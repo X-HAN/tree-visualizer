@@ -1,0 +1,34 @@
+class Node:
+    def __init__(self, name, height=50):
+        self.name = name
+        self.height = height  # Власна висота
+        self.children = []
+        self.expanded = False
+        self.y_pos = 0
+        self.total_subtree_height = height
+
+    def calculate_sizes(self, spacing=20):
+        """Прохід знизу вгору: рахуємо, скільки місця займає гілка"""
+        if not self.expanded or not self.children:
+            self.total_subtree_height = self.height
+            return self.total_subtree_height
+
+        children_height = sum(child.calculate_sizes(spacing) for child in self.children)
+        # Додаємо відступи між дітьми
+        children_height += spacing * (len(self.children) - 1)
+        
+        # Гілка займає або свою висоту, або висоту дітей (що більше)
+        self.total_subtree_height = max(self.height, children_height)
+        return self.total_subtree_height
+
+    def set_positions(self, start_y, spacing=20):
+        """Прохід зверху вниз: розставляємо ноди з урахуванням зміщень"""
+        self.y_pos = start_y
+        
+        if self.expanded and self.children:
+            # Центруємо дітей відносно батька або просто кладемо каскадом
+            current_child_y = start_y
+            for child in self.children:
+                child.set_positions(current_child_y, spacing)
+                # Ось тут магія: кожна наступна дитина посувається на висоту попередньої
+                current_child_y += child.total_subtree_height + spacing

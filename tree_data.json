@@ -1,0 +1,111 @@
+{
+  "name": "Компанія",
+  "children": [
+    {
+      "name": "Відділ Розробки",
+      "children": [
+        {
+          "name": "Frontend Команда",
+          "children": [
+            {"name": "React Розробники", "children": []},
+            {"name": "Vue Розробники", "children": []}
+          ]
+        },
+        {
+          "name": "Backend Команда",
+          "children": [
+            {
+              "name": "Python Розробники",
+              "children": [
+                {"name": "Django Team", "children": []},
+                {
+                  "name": "FastAPI Team",
+                  "children": [
+                    {"name": "Microservices Group", "children": []},
+                    {"name": "API Gateway Group", "children": []}
+                  ]
+                }
+              ]
+            },
+            {"name": "Node.js Розробники", "children": []}
+          ]
+        },
+        {
+          "name": "QA Команда",
+          "children": [
+            {"name": "Автоматизатори", "children": []},
+            {"name": "Мануальні Тестувальники", "children": []}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Відділ Продажів",
+      "children": [
+        {
+          "name": "B2B Продажі",
+          "children": [
+            {"name": "Корпоративні Клієнти", "children": []},
+            {
+              "name": "Малий Бізнес",
+              "children": [
+                {"name": "Стартапи", "children": []},
+                {
+                  "name": "Локальний Бізнес",
+                  "children": [
+                    {"name": "Ресторани", "children": []},
+                    {"name": "Магазини", "children": []},
+                    {
+                      "name": "Сервіси",
+                      "children": [
+                        {"name": "Салони краси", "children": []},
+                        {"name": "Автосервіси", "children": []}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "B2C Продажі",
+          "children": [
+            {"name": "Онлайн Продажі", "children": []},
+            {"name": "Роздрібні Продажі", "children": []}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Відділ HR",
+      "children": [
+        {"name": "Рекрутмент", "children": []},
+        {"name": "Навчання та Розвиток", "children": []},
+        {
+          "name": "Компенсації та Пільги",
+          "children": [
+            {"name": "Зарплати", "children": []},
+            {"name": "Бонуси", "children": []},
+            {
+              "name": "Соціальний Пакет",
+              "children": [
+                {"name": "Медичне Страхування", "children": []},
+                {"name": "Спортивні Карти", "children": []},
+                {"name": "Навчальні Курси", "children": []}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Фінансовий Відділ",
+      "children": [
+        {"name": "Бухгалтерія", "children": []},
+        {"name": "Фінансовий Аналіз", "children": []},
+        {"name": "Податки", "children": []}
+      ]
+    }
+  ]
+}
